@@ -1,0 +1,18 @@
+# GTFOBins-Check aliases file
+# Format: alias=canonical_name
+# Lines starting with # are comments.
+python3=python
+python2=python
+ruby1.9=ruby
+ruby2.7=ruby
+node=nodejs
+nodejs=node
+perl5=perl
+php7=php
+php8=php
+php5=php
+gawk=awk
+nc=netcat
+ncat=netcat
+nc.openbsd=netcat
+nc.traditional=netcat

@@ -1,0 +1,4 @@
+/usr/bin/python3 cap_setuid=ep
+/usr/bin/tar cap_dac_read_search=ep
+/usr/bin/nmap cap_net_raw,cap_net_admin=eip
+/usr/bin/ping cap_net_raw=ep

@@ -1,0 +1,7 @@
+(root) NOPASSWD: /usr/bin/find
+(root) NOPASSWD: /tmp/nano
+(ALL : ALL) ALL
+(root) SETENV: /usr/bin/python3 *
+(deploy) /usr/bin/rsync --server *
+(root) !/usr/bin/vim
+Defaults env_keep += "LD_PRELOAD PYTHONPATH"
